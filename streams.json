@@ -8,7 +8,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "cfb626fd5a4fdd500093490f10bb5c283999f1d2dbf67a35b0b15ce6e269eae4",
-    "path": "synthetic_imbalanced/agrawal_drift_imb9010.csv"
+    "path": "agrawal_drift_imb9010.csv"
   },
   "Agrawal_abrupt": {
     "samples": 1000000,
@@ -19,7 +19,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "5d18ae29ecb2a76979730f7a71aac3d0d0fe265571878cb9f8e953c17630f5f5",
-    "path": "sarn_preprocessed/agr_a.csv"
+    "path": "agr_a.csv"
   },
   "Agrawal_gradual": {
     "samples": 1000000,
@@ -30,7 +30,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "d6692c279a04af09ad5b9ff95a28326e677bc897dd29d9684222cd2dbea47c69",
-    "path": "sarn_preprocessed/agr_g.csv"
+    "path": "agr_g.csv"
   },
   "Airlines": {
     "samples": 539383,
@@ -41,7 +41,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "320f03ffcd61b0a9585e7ff9d793df665dc8fbf8fb5b39f8c27e485d874414bd",
-    "path": "real/real_clean/airlines_clean.csv"
+    "path": "airlines_clean.csv"
   },
   "BNG_bridges": {
     "samples": 1000000,
@@ -52,7 +52,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "7a3ee66e5c7930ee035219ac83853bdc56097ffaec75a4448258ab033c46b6b9",
-    "path": "sarn_preprocessed/BNG_bridges-1vsAll.csv"
+    "path": "BNG_bridges-1vsAll.csv"
   },
   "BNG_lymph": {
     "samples": 1000000,
@@ -65,7 +65,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "8ad72c9ebf9021b936aaba5c849515ca70414aa981475beae32e58fdb47c3328",
-    "path": "sarn_preprocessed/BNG_lymph.csv"
+    "path": "BNG_lymph.csv"
   },
   "BNG_zoo": {
     "samples": 1000000,
@@ -81,7 +81,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "2cd61c23038995c3b45a5f02c3cde1d04901fcd3c5e6613ee4a49b67c4ba0757",
-    "path": "sarn_preprocessed/BNG_zoo.csv"
+    "path": "BNG_zoo.csv"
   },
   "ELEC": {
     "samples": 45312,
@@ -92,7 +92,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "d10c73eadcd6228345ffd6cfd74c08613bc8da4f0dbe5424637ef240d6fee051",
-    "path": "real/real_clean/elec_clean.csv"
+    "path": "elec_clean.csv"
   },
   "ElectCovid": {
     "samples": 17061,
@@ -103,7 +103,7 @@
     ],
     "pretrain_samples": 853,
     "sha256": "a542bf9b9b070b2e6cb416620b86f58d590102a3eee1953ba3e97f5a82b3efa3",
-    "path": "real/real_clean/elect_covid_clean.csv"
+    "path": "elect_covid_clean.csv"
   },
   "FakeNewsComb": {
     "samples": 11561,
@@ -114,7 +114,7 @@
     ],
     "pretrain_samples": 578,
     "sha256": "6672ec5b4808ee4825e544b03e3350bb70324dbf2b1ae56cb54f3f8f16bf2282",
-    "path": "real/real_clean/comb_clean.csv"
+    "path": "comb_clean.csv"
   },
   "Jigsaw": {
     "samples": 159571,
@@ -125,7 +125,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "c24859774a396febfd1679aa910d6a544bafa24bc2595625fb0cf05a02a27157",
-    "path": "real/real_clean/jigsaw_clean.csv"
+    "path": "jigsaw_clean.csv"
   },
   "KDD99": {
     "samples": 494021,
@@ -136,7 +136,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "6abac0d25102d205ed03aa63b5423648b16549cf18778290b5123f90800f55bd",
-    "path": "real/real_clean/kdd99_clean.csv"
+    "path": "kdd99_clean.csv"
   },
   "KDD99_multiclass": {
     "samples": 494021,
@@ -168,7 +168,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "35b133e8c86b150edb3b2e267310c86ab1f0c5fd52a1214fb093ebd4c0e858e8",
-    "path": "real/real_clean/kdd99_multiclass_clean.csv"
+    "path": "kdd99_multiclass_clean.csv"
   },
   "MC_Abrupt_3C_70155": {
     "samples": 50000,
@@ -180,7 +180,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "59162433d2a4883bdefe466c075f7e986584b16bfdb1664ffb6c6d10305a1372",
-    "path": "synthetic_multiclass/mc_abrupt_3c_70155.csv"
+    "path": "mc_abrupt_3c_70155.csv"
   },
   "MC_Gradual_3C_70155": {
     "samples": 50000,
@@ -192,7 +192,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "f75be1099c85879633cc58e388db6cd69f4c4017ffc59cc28629ad4dd5d69df9",
-    "path": "synthetic_multiclass/mc_gradual_3c_70155.csv"
+    "path": "mc_gradual_3c_70155.csv"
   },
   "MC_Reoccurring_3C_80155": {
     "samples": 50000,
@@ -204,7 +204,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "31f1eb2362ad4d78129bc12e4fa75a4054f96516005d958426f69ec7e7b5b3b5",
-    "path": "synthetic_multiclass/mc_reoccurring_3c_80155.csv"
+    "path": "mc_reoccurring_3c_80155.csv"
   },
   "SEA_Imb9010": {
     "samples": 49998,
@@ -215,7 +215,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "c028dd28fb2f8dd5d0dcbf26e9c23d38ae1f14066bf5e069e3eff59c7aab8c4f",
-    "path": "synthetic_imbalanced/sea_stationary_imb9010.csv"
+    "path": "sea_stationary_imb9010.csv"
   },
   "SEA_abrupt": {
     "samples": 1000000,
@@ -226,7 +226,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "b1a48e927e5850a7b43dbf0eda7257d103ab1bcf76f1f21cab50be98bf672d48",
-    "path": "sarn_preprocessed/sea_a.csv"
+    "path": "sea_a.csv"
   },
   "SEA_gradual": {
     "samples": 1000000,
@@ -237,7 +237,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "ac2b115dc57dcbb2a9408284b6cd4b463040f57ce064e9de2f271b3e20ace2d9",
-    "path": "sarn_preprocessed/sea_g.csv"
+    "path": "sea_g.csv"
   },
   "Shuttle": {
     "samples": 58000,
@@ -253,7 +253,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "97dd7afe2f33d13caffafdf1a225e6a6ea6013982a10bc34010e8e37e461bf59",
-    "path": "real/real_clean/shuttle_clean.csv"
+    "path": "shuttle_clean.csv"
   },
   "hyperplane_gradual_imb9010": {
     "samples": 49998,
@@ -264,7 +264,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "6926be5e10fc94c85757b53d26c787edeebeba0250f298f38b42de9d72eb64d6",
-    "path": "synthetic_imbalanced/hyperplane_gradual_imb9010.csv"
+    "path": "hyperplane_gradual_imb9010.csv"
   },
   "led": {
     "samples": 100000,
@@ -283,7 +283,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "fe232aff56991a81392da5f4b9d750cbf7a32f3e8d4b6d025bc793debddce7c6",
-    "path": "sarn_preprocessed/led.csv"
+    "path": "led.csv"
   },
   "mixed_b": {
     "samples": 999999,
@@ -294,7 +294,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "0d7d0045015a87d59c89a3d970bb0517f6b2c8d23cec4a7f06f84fa1a65fd7e6",
-    "path": "sarn_preprocessed/mixed_balanced.csv"
+    "path": "mixed_balanced.csv"
   },
   "mixed_imb": {
     "samples": 999999,
@@ -305,7 +305,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "ceef386ff80dbb924b898229837e9e2ed4ebeca1467aba161b0afac4d28c25fc",
-    "path": "sarn_preprocessed/mixed_imbalanced.csv"
+    "path": "mixed_imbalanced.csv"
   },
   "rbf_drift": {
     "samples": 999999,
@@ -316,7 +316,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "ea0c95d8f68d61a9738982829e0ebc74baa99f766b31313389031a31bf04b88e",
-    "path": "sarn_preprocessed/rbf_drift_1.csv"
+    "path": "rbf_drift_1.csv"
   },
   "rbf_no_drift": {
     "samples": 999999,
@@ -327,7 +327,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "7723d82c3bdf9fabdfe2c49252eaa26256b462d944dc380e4abe4d10f44e00f3",
-    "path": "real/real_clean/rbf_no_drift_clean.csv"
+    "path": "rbf_no_drift_clean.csv"
   },
   "stagger": {
     "samples": 100000,
@@ -338,7 +338,7 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "b36a8abd16391219f07d21a2196184363a37a514dbc606b82913639b7f60fa45",
-    "path": "sarn_preprocessed/stagger.csv"
+    "path": "stagger.csv"
   },
   "waveform": {
     "samples": 999999,
@@ -350,6 +350,6 @@
     ],
     "pretrain_samples": 2000,
     "sha256": "b02d4153540c9aa9f59c0e3c85b3436f5ce092ff056bf39982dae0b7d19b94dc",
-    "path": "sarn_preprocessed/waveform_drift.csv"
+    "path": "waveform_drift.csv"
   }
 }
